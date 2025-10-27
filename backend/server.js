@@ -20,7 +20,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Connect to MongoDB
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/loantrack')
+mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/loancode')
 .then(() => console.log('✅ MongoDB connected locally'))
 .catch(err => console.log(err));
 
